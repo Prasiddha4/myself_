@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prasiddha Gautam - Student Profile</title>
+</head>
+<body id="top">
+
+  <header>
+    <h1>Prasiddha Gautam</h1>
+    <p>Computer Engineering student at Advanced College of Engineering and Management</p>
+    <nav>
+      <a href="#about">About</a> |
+      <a href="#education">Education</a> |
+      <a href="#interests">Interests</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <img src="images/my_pic.jpg" alt="Photo of Prasiddha Gautam" width="150">
+      <p>I am a third-year computer engineering student learning web development this semester. I enjoy football, reading, and listening to music in my free time.</p>
+      <p>Check out <a href="https://mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a> for HTML tutorials.</p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Level</th>
+            <th>Institution</th>
+            <th>Year</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Bachelor</td>
+            <td>Advanced College of Engineering and Management</td>
+            <td>2024 - present</td>
+          </tr>
+          <tr>
+            <td>+2 Science</td>
+            <td>Nightingale College</td>
+            <td>2021 - 2023</td>
+          </tr>
+          <tr>
+            <td>SEE</td>
+            <td>Rarahil Memorial School</td>
+            <td>2021</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="interests">
+      <h2>Interests and Goals</h2>
+      <h3>My hobbies</h3>
+      <ul>
+        <li>Football</li>
+        <li>Reading Books</li>
+        <li>Listening Music</li>
+        <li>Travelling</li>
+      </ul>
+
+      <h3>My goals this semester</h3>
+      <ol>
+        <li>Pass all subjects comfortably</li>
+        <li>Build clean web projects</li>
+        <li>Improve my coding skills</li>
+      </ol>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form method="post">
+        <p>
+          <label for="name">Full name:</label>
+          <input type="text" id="name" name="name" required>
+        </p>
+
+        <p>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+          <label for="phone">Phone (10 digits):</label>
+          <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+        </p>
+
+        <fieldset>
+          <legend>Gender</legend>
+          <input type="radio" id="male" name="gender" value="male">
+          <label for="male">Male</label>
+
+          <input type="radio" id="female" name="gender" value="female">
+          <label for="female">Female</label>
+
+          <input type="radio" id="other" name="gender" value="other">
+          <label for="other">Other</label>
+        </fieldset>
+
+        <p>
+          <label for="program">Program:</label>
+          <select id="program" name="program" required>
+            <option value="">-- Select --</option>
+            <option value="bct">Computer Engineering</option>
+            <option value="bei">Electronics Engineering</option>
+            <option value="bce">Civil Engineering</option>
+          </select>
+        </p>
+
+        <fieldset>
+          <legend>Interests</legend>
+          <input type="checkbox" id="web" name="interests" value="web">
+          <label for="web">Web development</label>
+
+          <input type="checkbox" id="ai" name="interests" value="ai">
+          <label for="ai">AI</label>
+
+          <input type="checkbox" id="networks" name="interests" value="networks">
+          <label for="networks">Networks</label>
+        </fieldset>
+
+        <p>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="4" cols="35"></textarea>
+        </p>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Prasiddha Gautam | <a href="#top">Back to top</a></p>
+  </footer>
+
+</body>
+</html>
