@@ -1,0 +1,136 @@
+/* Ensures padding and border are included inside an element's total width and height */
+* {
+    box-sizing: border-box;
+}
+
+/* Sets the base font, readable line spacing, warm off-white page background, and removes default margin */
+body {
+    font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #faf8f5;
+    color: #2b2d42;
+    margin: 0;
+    padding: 0;
+}
+
+/* Styles the top header banner with a deep charcoal background and centered white text */
+.banner {
+    background-color: #2b2d42;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 16px;
+    border-bottom: 4px solid #d95d39;
+}
+
+/* Removes top margin on the main page title and sets its size */
+.banner h1 {
+    margin: 0 0 8px 0;
+    font-size: 2rem;
+}
+
+/* Styles the subtitle tagline inside the header */
+.banner p {
+    margin: 0 0 18px 0;
+    color: #edf2f4;
+}
+
+/* Mobile-first Flexbox navigation: stacks links vertically in a centered column on phones */
+.main-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Styles navigation links with padding, rounded corners, and no underline */
+.main-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+/* Adds a warm terracotta background highlight when hovering over a navigation link */
+.main-nav a:hover {
+    background-color: #d95d39;
+}
+
+/* Centers the main content area and restricts maximum width for readability */
+.container {
+    max-width: 1100px;
+    margin: 26px auto;
+    padding: 0 16px;
+}
+
+/* Adds spacing below the About section */
+.about-section {
+    margin-bottom: 28px;
+}
+
+/* Styles section headings with the warm terracotta accent color */
+.about-section h2,
+.gallery-section h2 {
+    color: #d95d39;
+}
+
+/* Mobile-first CSS Grid: displays the 6 gallery cards in 1 column on narrow phone screens */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* Styles each gallery article as a clean white card with border, rounded corners, and padding */
+.card {
+    background-color: #ffffff;
+    border: 1px solid #e5dfd5;
+    border-radius: 10px;
+    padding: 16px;
+}
+
+/* Makes images responsive so they fit cleanly inside their card without overflowing */
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+}
+
+/* Styles the heading inside each gallery card */
+.card h3 {
+    margin: 12px 0 6px 0;
+    color: #2b2d42;
+}
+
+/* Removes extra bottom margin from the description paragraph inside each card */
+.card p {
+    margin: 0;
+    color: #555b6e;
+}
+
+/* Styles the bottom contact footer banner */
+.site-footer {
+    background-color: #2b2d42;
+    color: #edf2f4;
+    text-align: center;
+    padding: 18px 16px;
+    margin-top: 36px;
+}
+
+/* Media query for tablets and laptops (768px and wider) */
+@media (min-width: 768px) {
+    /* Switches navigation links from a vertical column to a horizontal centered row */
+    .main-nav {
+        flex-direction: row;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    /* Switches the gallery grid from 1 column to 3 equal columns */
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
