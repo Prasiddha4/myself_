@@ -1,0 +1,195 @@
+/* 1. Setup */
+* {
+    box-sizing: border-box;
+}
+
+/* 2. Typography and colours */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7f5;
+    color: #24332c;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-size: 2.2rem;
+    margin: 0 0 8px 0;
+}
+
+h2 {
+    font-size: 1.5rem;
+    color: #1b4332;
+    margin-top: 0;
+}
+
+h3 {
+    font-size: 1.15rem;
+    color: #1b4332;
+}
+
+/* 3. Header and navigation */
+.site-header {
+    background-color: #1b4332;
+    color: #ffffff;
+    text-align: center;
+    padding: 28px 16px;
+}
+
+.site-header p {
+    margin: 0 0 18px 0;
+    color: #d8f3dc;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+.navbar a:hover {
+    background-color: #2d6a4f;
+}
+
+/* 4. Box model */
+.container {
+    max-width: 820px;
+    margin: 28px auto;
+    padding: 0 16px;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #d5e2db;
+    border-radius: 10px;
+    padding: 24px;
+    margin-bottom: 24px;
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+    border-color: #95d5b2;
+    box-shadow: 0 4px 12px rgba(27, 67, 50, 0.08);
+}
+
+.profile-photo {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #1b4332;
+    display: block;
+    margin-bottom: 16px;
+}
+
+/* 5. Flexbox layout */
+.flex-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.flex-item {
+    flex: 1 1 280px;
+}
+
+/* 6. Table and form */
+.edu-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+.edu-table th,
+.edu-table td {
+    border: 1px solid #cddad3;
+    padding: 12px;
+    text-align: left;
+}
+
+.edu-table th {
+    background-color: #1b4332;
+    color: #ffffff;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+fieldset.form-group {
+    border: 1px solid #c7d6ce;
+    border-radius: 6px;
+    padding: 10px 14px;
+}
+
+fieldset.form-group label {
+    display: inline-block;
+    margin-right: 16px;
+    font-weight: normal;
+}
+
+.form-field {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #c7d6ce;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.form-field:focus {
+    outline: none;
+    border-color: #1b4332;
+    background-color: #eef7f2;
+}
+
+.btn-submit {
+    background-color: #1b4332;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 24px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-submit:hover {
+    background-color: #2d6a4f;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #e3ece7;
+    text-align: center;
+    padding: 18px;
+    color: #2d4237;
+    font-size: 0.95rem;
+}
+
+.site-footer a {
+    color: #1b4332;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    text-decoration: underline;
+}

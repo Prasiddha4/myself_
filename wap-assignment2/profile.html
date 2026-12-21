@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prasiddha Gautam - Student Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>Prasiddha Gautam</h1>
+        <p>Computer Engineering student at Advanced College of Engineering and Management</p>
+        <nav class="navbar">
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#interests">Interests</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="about" class="card">
+            <h2>About Me</h2>
+            <img src="images/my_pic.jpg" alt="Photo of Prasiddha Gautam" class="profile-photo">
+            <p>I am a third-year computer engineering student learning web development this semester. I enjoy football, reading, and listening to music in my free time.</p>
+            <p>Check out <a href="https://mozilla.org" target="_blank">MDN Web Docs</a> for HTML tutorials.</p>
+        </section>
+
+        <section id="education" class="card">
+            <h2>Education</h2>
+            <table class="edu-table">
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bachelor</td>
+                        <td>Advanced College of Engineering and Management</td>
+                        <td>2024 - present</td>
+                    </tr>
+                    <tr>
+                        <td>+2 Science</td>
+                        <td>Nightingale College</td>
+                        <td>2021 - 2023</td>
+                    </tr>
+                    <tr>
+                        <td>SEE</td>
+                        <td>Rarahil Memorial School</td>
+                        <td>2021</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="interests" class="card">
+            <h2>Interests and Goals</h2>
+            <div class="flex-container">
+                <div class="flex-item">
+                    <h3>My hobbies</h3>
+                    <ul>
+                        <li>Football</li>
+                        <li>Reading Books</li>
+                        <li>Listening Music</li>
+                        <li>Travelling</li>
+                    </ul>
+                </div>
+                <div class="flex-item">
+                    <h3>My goals this semester</h3>
+                    <ol>
+                        <li>Pass all subjects comfortably</li>
+                        <li>Build clean web projects</li>
+                        <li>Improve my coding skills</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="card">
+            <h2>Contact Me</h2>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="fullname">Full name:</label>
+                    <input type="text" id="fullname" name="fullname" class="form-field" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" class="form-field" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone (10 digits):</label>
+                    <input type="tel" id="phone" name="phone" class="form-field" pattern="[0-9]{10}">
+                </div>
+
+                <fieldset class="form-group">
+                    <legend>Gender</legend>
+                    <label><input type="radio" name="gender" value="male"> Male</label>
+                    <label><input type="radio" name="gender" value="female"> Female</label>
+                    <label><input type="radio" name="gender" value="other"> Other</label>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="program">Program:</label>
+                    <select id="program" name="program" class="form-field">
+                        <option value="">-- Select --</option>
+                        <option value="computer">Computer Engineering</option>
+                        <option value="electronics">Electronics Engineering</option>
+                        <option value="civil">Civil Engineering</option>
+                    </select>
+                </div>
+
+                <fieldset class="form-group">
+                    <legend>Interests</legend>
+                    <label><input type="checkbox" name="interests" value="web"> Web development</label>
+                    <label><input type="checkbox" name="interests" value="ai"> AI</label>
+                    <label><input type="checkbox" name="interests" value="networks"> Networks</label>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" class="form-field"></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Prasiddha Gautam | <a href="#top">Back to top</a></p>
+    </footer>
+
+</body>
+</html>
